@@ -1,0 +1,23 @@
+{
+  "name": "rate-limiting-pattern",
+  "version": "0.1.0",
+  "description": "Rate Limiting Pattern hook for Claude Code — per-category sliding-window limits for Bash commands",
+  "author": "Vassa",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "hooks",
+    "rate-limiting",
+    "safety"
+  ],
+  "scripts": {
+    "test": "node tests/rate-limit.test.js && node tests/integration.test.js",
+    "test:unit": "node tests/rate-limit.test.js",
+    "test:integration": "node tests/integration.test.js",
+    "rate-limit:status": "node hooks/rate-limit-hook.js --list",
+    "rate-limit:clear": "node hooks/rate-limit-hook.js --clear"
+  },
+  "engines": {
+    "node": ">=14.14"
+  }
+}
