@@ -11,13 +11,22 @@
     "safety"
   ],
   "scripts": {
-    "test": "node tests/rate-limit.test.js && node tests/integration.test.js",
+    "test": "node tests/rate-limit.test.js && node tests/integration.test.js && node tests/payload.test.js",
     "test:unit": "node tests/rate-limit.test.js",
     "test:integration": "node tests/integration.test.js",
+    "test:payload": "node tests/payload.test.js",
     "rate-limit:status": "node hooks/rate-limit-hook.js --list",
     "rate-limit:clear": "node hooks/rate-limit-hook.js --clear"
   },
   "engines": {
     "node": ">=14.14"
-  }
+  },
+  "files": [
+    "hooks",
+    "lib",
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    "package.json"
+  ]
 }
